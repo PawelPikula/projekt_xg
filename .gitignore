@@ -1,5 +1,8 @@
 data/raw/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
 .Rproj.user/
 .Rhistory
 .RData
-.DS_Store
